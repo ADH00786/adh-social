@@ -1,0 +1,6 @@
+{"chaos_head":["Clinic managers:","3 hours a day","on reminder calls..."],"chaos_hl":1,
+"messages":[["Patient - 10:30 AM","Is my slot confirmed?"],["Reception","12 calls still to make"],["Patient - 11:00 AM","Can I come at 5 instead?"],["Doctor","Why 4 no-shows today?"],["Patient - 2:15 PM","Forgot my appointment!"],["Reception","Register is full again"],["Patient - 4:00 PM","Where is the clinic?"],["Lab","Reports not sent yet"],["Patient - 6:30 PM","Need to cancel, sorry"],["Manager","Fill the empty slots!"]],
+"pending_word":"calls left","calm_head":["...now","0 calls."],
+"done":[["Reminders","Sent on WhatsApp a day before"],["Patients","Confirm or reschedule in 1 tap"],["Empty slots","Offered to the waiting list"],["Doctor","Today's list at 8 AM"]],
+"calm_note":"Fewer no-shows. Runs by itself.","counter":0,"counter_note":"no client hours added yet",
+"cta_main":"Comment AUTOMATE","cta1":"Tell us your clinic's busiest task.","cta2":"We'll 10-Second Fix it next."}
