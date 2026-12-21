@@ -1,0 +1,6 @@
+{"chaos_head":["Diagnostic labs:","50 calls a day","\"Is my report ready?\""],"chaos_hl":1,
+"messages":[["Patient - Blood test","Is my report ready?"],["Reception","22 calls on hold"],["Doctor's clinic","Send report urgently"],["Patient - Thyroid","Can you WhatsApp it?"],["Technician","Who printed batch 4?"],["Patient - X-ray","Report lost, resend pls"],["Manager","Why are phones ringing?"],["Patient - Sugar","When will it come?"],["Courier","3 reports not delivered"],["Patient - Lipid","Still waiting since 9"]],
+"pending_word":"calls","calm_head":["...now","0 calls."],
+"done":[["Report ready","Patient alerted on WhatsApp"],["Secure PDF","Sent to patient and doctor"],["Pending list","Updated every hour"],["Reception","Free for walk-ins"]],
+"calm_note":"Reports reach patients by themselves.","counter":0,"counter_note":"no client hours added yet",
+"cta_main":"Comment AUTOMATE","cta1":"Run a lab? Tell us your busiest task.","cta2":"We'll 10-Second Fix it next."}
